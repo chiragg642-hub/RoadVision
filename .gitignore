@@ -7,6 +7,7 @@ dataset/labels/
 
 foreign_data/
 selected_foreign_data/
+dataset_rebuilt_old/
 
 # Model weights
 models/*.pt
@@ -21,3 +22,8 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+dataset_rebuilt/
+dataset_rebuilt.zip
+backend/data/
+frontend/node_modules/
+frontend/dist/
