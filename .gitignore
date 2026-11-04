@@ -1,5 +1,6 @@
 # Virtual environment
 .venv/
+.vscode/
 
 # Dataset images and labels
 dataset/images/
@@ -27,3 +28,5 @@ dataset_rebuilt.zip
 backend/data/
 frontend/node_modules/
 frontend/dist/
+
+backend/.env

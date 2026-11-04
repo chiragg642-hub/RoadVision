@@ -10,7 +10,7 @@ A local demo interface for reviewing road photos and videos with the trained YOL
 
 ## Configure the model
 
-Put the trained checkpoint at `weights/best.pt`, or set `MODEL_PATH` in `backend/.env` to its full path. Start from `backend/.env.example`. The weights file is not included in this repository.
+Put the trained checkpoint at `models/best.pt`, or set `MODEL_PATH` in `backend/.env` to its full path. Start from `backend/.env.example`.
 
 ## Start the API
 

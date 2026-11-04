@@ -20,7 +20,7 @@ OUTPUT_DIR = DATA_DIR / "outputs"
 for directory in (UPLOAD_DIR, OUTPUT_DIR):
     directory.mkdir(parents=True, exist_ok=True)
 
-MODEL_PATH = Path(os.getenv("MODEL_PATH", str(BASE_DIR / ".." / "weights" / "best.pt"))).expanduser()
+MODEL_PATH = Path(os.getenv("MODEL_PATH", str(BASE_DIR / ".." / "models" / "best.pt"))).expanduser()
 MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "500"))
 SAMPLE_FPS = float(os.getenv("VIDEO_SAMPLE_FPS", "2"))
 MAX_VIDEO_SECONDS = int(os.getenv("MAX_VIDEO_SECONDS", "600"))
