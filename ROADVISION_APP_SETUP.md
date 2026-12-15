@@ -39,7 +39,7 @@ Open `http://localhost:5173`. Vite forwards API and annotated-media requests to 
 
 ## Notes
 
-- Video inference samples frames at 2 frames per second by default and writes an annotated MP4. Change `VIDEO_SAMPLE_FPS` in `backend/.env` to adjust sampling.
+- Video inference samples frames at 5 frames per second by default and writes an H.264-encoded MP4 for browser playback. The `imageio-ffmpeg` dependency provides the encoder. During analysis, the frontend shows progress based on processed video frames. Change `VIDEO_SAMPLE_FPS` in `backend/.env` to adjust sampling.
 - Upload size defaults to 500 MB and video duration to 10 minutes. Configure `MAX_UPLOAD_MB` and `MAX_VIDEO_SECONDS` for the machine running the API.
 - Analysis output is stored in `backend/data/outputs` so the result can be previewed and its CSV downloaded. Uploaded source files are removed after each request.
 - For local GPU inference, install the PyTorch build appropriate for the machine before installing Ultralytics, following the PyTorch installation selector.

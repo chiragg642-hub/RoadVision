@@ -4,3 +4,4 @@ python-multipart>=0.0.9
 ultralytics>=8.3,<9
 opencv-python-headless>=4.10
 pydantic-settings>=2.6
+imageio-ffmpeg>=0.5.1,<1
